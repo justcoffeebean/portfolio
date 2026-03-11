@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neil Waweru — Software Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ── Navbar ── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">NW<span class="dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn-nav">Hire Me</a>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+    </div>
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ── Hero ── -->
+  <section class="hero" id="hero">
+    <div class="hero-inner">
+      <div class="hero-badge">👋 Available for opportunities</div>
+      <h1 class="hero-title">
+        Hi, I'm <span class="green">Neil Waweru</span><br />
+        Software Engineer
+      </h1>
+      <p class="hero-sub">
+        I build full-stack web applications with a focus on clean architecture, 
+        real-time systems, and AI-powered features. Based in Nairobi, Kenya.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">View My Work →</a>
+        <a href="#contact" class="btn-outline">Get In Touch</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-val">4</span>
+          <span class="stat-label">Projects Built</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-val">8+</span>
+          <span class="stat-label">Technologies</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-val">2+</span>
+          <span class="stat-label">Years Learning</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-glow"></div>
+  </section>
+
+  <!-- ── About ── -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-label">About Me</div>
+      <h2 class="section-title">Passionate about building things that matter</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm a Software Engineering student at <strong>United States International 
+            University – Africa</strong>, passionate about building practical, production-ready 
+            applications that solve real problems.
+          </p>
+          <p>
+            My focus is full-stack web development — from designing database schemas and 
+            building REST APIs to crafting polished user interfaces. I'm particularly 
+            interested in <strong>AI-powered applications</strong>, <strong>real-time systems</strong>, 
+            and <strong>data engineering pipelines</strong>.
+          </p>
+          <p>
+            I also hold a <strong>Certificate in Data Analysis and Visualization</strong> 
+            from Strathmore University, which gives me a strong foundation in working 
+            with data at scale.
+          </p>
+          <div class="about-links">
+            <a href="https://github.com/justcoffeebean" target="_blank" class="about-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+            <a href="mailto:neilwaweru@email.com" class="about-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
+              Email
+            </a>
+          </div>
+        </div>
+        <div class="about-cards">
+          <div class="about-card">
+            <span class="about-card-icon">🎓</span>
+            <div>
+              <p class="about-card-title">BSc Software Engineering</p>
+              <p class="about-card-sub">USIU-Africa · 2023 – Present</p>
+            </div>
+          </div>
+          <div class="about-card">
+            <span class="about-card-icon">📊</span>
+            <div>
+              <p class="about-card-title">Certificate in Data Analysis</p>
+              <p class="about-card-sub">Strathmore University · 2023</p>
+            </div>
+          </div>
+          <div class="about-card">
+            <span class="about-card-icon">📍</span>
+            <div>
+              <p class="about-card-title">Based in Nairobi, Kenya</p>
+              <p class="about-card-sub">Open to remote opportunities</p>
+            </div>
+          </div>
+          <div class="about-card">
+            <span class="about-card-icon">💼</span>
+            <div>
+              <p class="about-card-title">Seeking Internship</p>
+              <p class="about-card-sub">Industrial attachment opportunities</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Skills ── -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-label">Technical Skills</div>
+      <h2 class="section-title">What I work with</h2>
+      <div class="skills-grid">
+
+        <div class="skill-group">
+          <h3 class="skill-group-title">Frontend</h3>
+          <div class="skill-tags">
+            <span class="tag">React</span>
+            <span class="tag">Next.js</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Tailwind</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group-title">Backend</h3>
+          <div class="skill-tags">
+            <span class="tag">Node.js</span>
+            <span class="tag">Express</span>
+            <span class="tag">Python</span>
+            <span class="tag">Flask</span>
+            <span class="tag">REST APIs</span>
+            <span class="tag">WebSockets</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group-title">Databases</h3>
+          <div class="skill-tags">
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">ClickHouse</span>
+            <span class="tag">SQLite</span>
+            <span class="tag">Redis</span>
+            <span class="tag">Supabase</span>
+            <span class="tag">SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group-title">Tools & Infrastructure</h3>
+          <div class="skill-tags">
+            <span class="tag">Docker</span>
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+            <span class="tag">Groq API</span>
+            <span class="tag">Socket.io</span>
+            <span class="tag">BullMQ</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group-title">Other Languages</h3>
+          <div class="skill-tags">
+            <span class="tag">C++</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Python</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group-title">Concepts</h3>
+          <div class="skill-tags">
+            <span class="tag">DAG Algorithms</span>
+            <span class="tag">LLM Pipelines</span>
+            <span class="tag">Data Engineering</span>
+            <span class="tag">JWT Auth</span>
+            <span class="tag">RBAC</span>
+            <span class="tag">RAG</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Projects ── -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-label">Projects</div>
+      <h2 class="section-title">Things I've built</h2>
+      <div class="projects-grid">
+
+        <div class="project-card featured">
+          <div class="project-header">
+            <div class="project-icon">⚡</div>
+            <div class="project-links">
+              <a href="https://github.com/justcoffeebean/flowboard" target="_blank" class="project-link">GitHub →</a>
+            </div>
+          </div>
+          <div class="project-badge">Featured</div>
+          <h3 class="project-title">FlowBoard</h3>
+          <p class="project-desc">
+            A real-time visual workflow automation platform. Users drag and drop nodes onto a canvas, 
+            connect them, and execute multi-step workflows with live WebSocket feedback.
+          </p>
+          <ul class="project-highlights">
+            <li>Custom DAG executor using Kahn's topological sort algorithm</li>
+            <li>Real-time execution via Socket.io with live node highlighting</li>
+            <li>Version history with full rollback support</li>
+            <li>Retry logic with exponential backoff (1s → 2s → 4s)</li>
+          </ul>
+          <div class="project-tags">
+            <span class="tag tag-sm">React</span>
+            <span class="tag tag-sm">Node.js</span>
+            <span class="tag tag-sm">Socket.io</span>
+            <span class="tag tag-sm">PostgreSQL</span>
+            <span class="tag tag-sm">React Flow</span>
+          </div>
+        </div>
+
+        <div class="project-card featured">
+          <div class="project-header">
+            <div class="project-icon">🔍</div>
+            <div class="project-links">
+              <a href="https://github.com/justcoffeebean/contractlens" target="_blank" class="project-link">GitHub →</a>
+            </div>
+          </div>
+          <div class="project-badge">Featured</div>
+          <h3 class="project-title">ContractLens</h3>
+          <p class="project-desc">
+            An AI-powered contract analysis platform. Upload any PDF contract and receive 
+            instant risk assessments, red flag detection, and plain-English summaries.
+          </p>
+          <ul class="project-highlights">
+            <li>Multi-step LLM pipeline using Groq (Llama 3.3 70B)</li>
+            <li>Clause-by-clause risk scoring (low / medium / high)</li>
+            <li>Follow-up Q&A with full contract context</li>
+            <li>Analysis history saved to PostgreSQL</li>
+          </ul>
+          <div class="project-tags">
+            <span class="tag tag-sm">Next.js</span>
+            <span class="tag tag-sm">Groq API</span>
+            <span class="tag tag-sm">LLM</span>
+            <span class="tag tag-sm">PDF Parsing</span>
+            <span class="tag tag-sm">Supabase</span>
+          </div>
+        </div>
+
+        <div class="project-card featured">
+          <div class="project-header">
+            <div class="project-icon">📊</div>
+            <div class="project-links">
+              <a href="https://github.com/justcoffeebean/pulsemetrics" target="_blank" class="project-link">GitHub →</a>
+            </div>
+          </div>
+          <div class="project-badge">Featured</div>
+          <h3 class="project-title">PulseMetrics</h3>
+          <p class="project-desc">
+            A self-hostable product analytics platform with a custom JavaScript tracking SDK — 
+            similar to Mixpanel. Built with a write-optimized data pipeline.
+          </p>
+          <ul class="project-highlights">
+            <li>Custom JS tracking SDK written from scratch (~3KB, zero dependencies)</li>
+            <li>Redis event buffer with batch inserts into ClickHouse</li>
+            <li>Auto page view, click, and session tracking</li>
+            <li>Real-time dashboard with auto-refresh</li>
+          </ul>
+          <div class="project-tags">
+            <span class="tag tag-sm">ClickHouse</span>
+            <span class="tag tag-sm">Redis</span>
+            <span class="tag tag-sm">Next.js</span>
+            <span class="tag tag-sm">Docker</span>
+            <span class="tag tag-sm">Vanilla JS SDK</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-icon">📦</div>
+            <div class="project-links">
+              <a href="https://github.com/justcoffeebean/techit-v2" target="_blank" class="project-link">GitHub →</a>
+            </div>
+          </div>
+          <h3 class="project-title">TechIT Inventory v2</h3>
+          <p class="project-desc">
+            A full-stack inventory management system rebuilt from Python/Flask to Node.js/React 
+            with a dark UI, charts, audit log, CSV export, and email alerts.
+          </p>
+          <div class="project-tags">
+            <span class="tag tag-sm">Next.js</span>
+            <span class="tag tag-sm">Node.js</span>
+            <span class="tag tag-sm">PostgreSQL</span>
+            <span class="tag tag-sm">Recharts</span>
+            <span class="tag tag-sm">JWT</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Education ── -->
+  <section class="section section-alt" id="education">
+    <div class="container">
+      <div class="section-label">Education</div>
+      <h2 class="section-title">My learning journey</h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-date">2023 — Present</div>
+            <h3 class="timeline-title">BSc Software Engineering</h3>
+            <p class="timeline-sub">United States International University – Africa</p>
+            <p class="timeline-desc">
+              Studying core software engineering principles including algorithms, 
+              data structures, database design, software architecture, and systems programming.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-date">Jan 2023 — Apr 2023</div>
+            <h3 class="timeline-title">Certificate in Data Analysis & Visualization</h3>
+            <p class="timeline-sub">Strathmore University</p>
+            <p class="timeline-desc">
+              Covered data analysis, cleaning, interpretation, and visualization techniques. 
+              Built a strong foundation for working with data at scale.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-date">2023</div>
+            <h3 class="timeline-title">KCSE — Grade B</h3>
+            <p class="timeline-sub">Njiiri School</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Contact ── -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-label">Contact</div>
+      <h2 class="section-title">Let's work together</h2>
+      <p class="contact-sub">
+        I'm currently seeking industrial attachment and internship opportunities. 
+        If you're looking for a motivated software engineering student who ships real projects, 
+        I'd love to hear from you.
+      </p>
+      <div class="contact-grid">
+        <a href="mailto:neilwaweru5@gmail.com" class="contact-card">
+          <span class="contact-icon">✉️</span>
+          <div>
+            <p class="contact-card-title">Email</p>
+            <p class="contact-card-val">neilwaweru5@gmail.com</p>
+          </div>
+        </a>
+        <a href="tel:+254704021757" class="contact-card">
+          <span class="contact-icon">📞</span>
+          <div>
+            <p class="contact-card-title">Phone</p>
+            <p class="contact-card-val">+254 704-021-757</p>
+          </div>
+        </a>
+        <a href="https://github.com/justcoffeebean" target="_blank" class="contact-card">
+          <span class="contact-icon">🐙</span>
+          <div>
+            <p class="contact-card-title">GitHub</p>
+            <p class="contact-card-val">justcoffeebean</p>
+          </div>
+        </a>
+        <div class="contact-card">
+          <span class="contact-icon">📍</span>
+          <div>
+            <p class="contact-card-title">Location</p>
+            <p class="contact-card-val">Nairobi, Kenya</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer class="footer">
+    <p>Built by Neil Waweru · <a href="https://github.com/justcoffeebean" target="_blank">GitHub</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
